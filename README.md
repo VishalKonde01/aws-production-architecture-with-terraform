@@ -138,7 +138,7 @@ Resources may be managed by other environment directories or separate state file
 3. Confirm the certificate is in the same Region as the ALB.
 4. Confirm the ALB has the expected HTTPS listener and port 443 security-group rule.
 
-## Learning outcomes
+## Learning outcomes:
 
 - AWS networking with public and private subnets.
 - Deploying web workloads behind an Application Load Balancer.
