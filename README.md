@@ -120,7 +120,7 @@ terraform destroy
 
 Resources may be managed by other environment directories or separate state files. Confirm state ownership and dependencies before cleanup. NAT Gateways and load balancers can incur charges while they exist.
 
-## Troubleshooting :
+## Troubleshooting
 
 ### ALB target health check times out
 
